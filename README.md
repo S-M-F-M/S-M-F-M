@@ -2,11 +2,11 @@
 
 ## 👨💻 About Me
 * 🔭 I'm currently working on **T_Pro**
-* 🌱 I'm currently learning **Python, JS**
+* 🌱 I'm currently learning **Python, Swift, JS**
 * 📫 How to reach me: **53446529+S-M-F-M@users.noreply.github.com**
 
 ## 🛠️ Languages & Tools
-* **Languages:** [Python, JavaScript, C++]
+* **Languages:** [Python, Swift, JavaScript]
 * **Frameworks:** [React, Node.js, Django]
 * **Tools:** [Git, Docker, AWS]
 
